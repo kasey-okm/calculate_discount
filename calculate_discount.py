@@ -18,5 +18,5 @@ if __name__ == "__main__":
             print(f"Final price after {discount_percent}% discount: {final_price:.2f}")
         else:
             print(f"No discount applied. Final price: {final_price:.2f}")
-    except ValueError:
-        print("Invalid input. Please enter numeric values for price
+        except ValueError:
+        print("Invalid input. Please enter numeric values for price and discount percentage.")
